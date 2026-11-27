@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **本仓库已归档（2026-11-27），请改用新版完整开源内容操作系统 👉 [zinan92/park-studio](https://github.com/zinan92/park-studio)**
+>
+> `park-studio` 整合了选题、双模式本地剪辑、12 平台按需半自动填表与真实复盘，并提供 macOS DMG 安装包，后续所有更新都在那边维护。
+
 <div align="center">
 
 # 内容工作台 · content-studio-open
